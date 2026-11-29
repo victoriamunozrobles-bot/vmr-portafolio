@@ -1,7 +1,8 @@
 import "./App.css";
+import Hero from "./components/Hero/Hero";
 
 function App() {
-  return <h2>Hola </h2>;
+  return <Hero></Hero>;
 }
 
 export default App;
