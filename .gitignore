@@ -1,0 +1,34 @@
+# Dependencias
+node_modules/
+
+# Archivos de compilación (gh-pages sube esto a su propia rama)
+dist/
+dist-ssr/
+build/
+
+# Seguridad: Variables de entorno y credenciales
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Logs y depuración
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Caché y pruebas
+.vite/
+.eslintcache
+coverage/
+
+# Editores y Sistema Operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?
