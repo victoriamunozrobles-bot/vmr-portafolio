@@ -1,8 +1,15 @@
 import "./App.css";
+
+import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 
 function App() {
-  return <Hero></Hero>;
+  return (
+    <>
+      <Navbar></Navbar>
+      <Hero></Hero>
+    </>
+  );
 }
 
 export default App;
